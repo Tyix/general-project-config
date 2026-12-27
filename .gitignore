@@ -1,0 +1,3 @@
+# 本机会话数据与备份，不入库
+.workbuddy/
+backups/
